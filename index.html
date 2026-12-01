@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahdi Bousnina — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4efe6;--ink:#1d1a16;--mute:#6b645a;--line:#d9d0c0;--card:#fbf8f2;--acc:#c2410c;--accink:#fff;--shadow:0 1px 0 rgba(0,0,0,.04),0 14px 30px -18px rgba(60,40,10,.35)}
+:root[data-theme=dark]{--bg:#14120f;--ink:#f1ebe0;--mute:#9d9486;--line:#2e2a24;--card:#1c1915;--acc:#f59e5b;--accink:#14120f;--shadow:0 14px 30px -18px rgba(0,0,0,.8)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14120f;--ink:#f1ebe0;--mute:#9d9486;--line:#2e2a24;--card:#1c1915;--acc:#f59e5b;--accink:#14120f;--shadow:0 14px 30px -18px rgba(0,0,0,.8)}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:600 15px "JetBrains Mono",monospace;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--acc)}
+nav ul{display:flex;gap:26px;list-style:none;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
+#tg{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:500 13px "JetBrains Mono",monospace;cursor:pointer}
+.hero{padding:96px 0 72px;border-bottom:1px solid var(--line)}
+.kicker{font:500 13px "JetBrains Mono",monospace;color:var(--acc);letter-spacing:.12em;text-transform:uppercase}
+h1{font:800 clamp(52px,9vw,112px)/.95 Fraunces,serif;letter-spacing:-.03em;margin:18px 0 28px}
+h1 em{font-style:italic;font-weight:400;color:var(--acc)}
+.lead{max-width:640px;font-size:21px;line-height:1.5;color:var(--mute)}
+.lead strong{color:var(--ink);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-block;padding:12px 22px;border-radius:99px;border:1px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn:hover{transform:translateY(-1px)}
+.badge{display:inline-flex;align-items:center;gap:8px;margin-top:40px;font:500 13px "JetBrains Mono",monospace;color:var(--mute)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3f9d5a;box-shadow:0 0 0 4px rgba(63,157,90,.2)}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+.sh{display:flex;gap:24px;align-items:baseline;margin-bottom:44px}
+.sh span{font:500 13px "JetBrains Mono",monospace;color:var(--acc)}
+h2{font:600 clamp(32px,4.5vw,48px)/1.1 Fraunces,serif;letter-spacing:-.02em}
+.proj{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj.r .pic{order:2}
+.pic img{width:100%;max-width:340px;display:block;margin:0 auto;border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.pic.ph{aspect-ratio:4/5;max-width:400px;margin:0 auto;border-radius:14px;border:1px dashed var(--line);display:grid;place-items:center;background:var(--card);font:500 56px Fraunces,serif;color:var(--acc)}
+.pic.art{background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:400px;margin:0 auto;box-shadow:var(--shadow);overflow:hidden}.pic.art svg{display:block;width:100%}.cap{font:600 20px Fraunces,serif;fill:var(--ink)}.big{font:800 40px Fraunces,serif;fill:var(--ink)}.sm{font:500 13px "JetBrains Mono",monospace;fill:var(--mute)}.tag{font:600 11px "JetBrains Mono",monospace;fill:var(--accink)}.portrait{width:200px;height:200px;border-radius:50%;object-fit:cover;border:3px solid var(--acc);box-shadow:var(--shadow)}.herogrid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}.xp{display:grid;gap:0}.xp div{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}.xp b{font:600 20px Fraunces,serif;display:block}.xp small{font:400 13px "JetBrains Mono",monospace;color:var(--mute)}.xp p{color:var(--mute);font-size:16px}@media(max-width:800px){.herogrid,.xp div{grid-template-columns:1fr}.portrait{width:140px;height:140px;order:-1}}
+.num{font:500 13px "JetBrains Mono",monospace;color:var(--mute)}
+.proj h3{font:600 32px/1.15 Fraunces,serif;margin:8px 0 14px;letter-spacing:-.01em}
+.proj p{color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.tags li{font:500 12.5px "JetBrains Mono",monospace;border:1px solid var(--line);background:var(--card);padding:4px 11px;border-radius:99px}
+.note{margin-top:14px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.box h4{font:600 20px Fraunces,serif;margin-bottom:12px}
+.box ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.box li{font:500 13px "JetBrains Mono",monospace;color:var(--mute)}
+.box li:not(:last-child)::after{content:" ·";color:var(--line)}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edu .box p{color:var(--mute);font-size:16px}
+.big{font:600 clamp(26px,4vw,40px)/1.2 Fraunces,serif;max-width:720px}
+.links{display:flex;flex-direction:column;gap:0;margin-top:36px;max-width:520px}
+.links a{display:flex;justify-content:space-between;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;font-weight:600}
+.links a:last-child{border-bottom:1px solid var(--line)}
+.links a:hover{color:var(--acc)}
+.links span{color:var(--mute);font:400 14px "JetBrains Mono",monospace}
+footer{padding:32px 0 56px;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:800px){nav ul{display:none}.proj,.edu,.grid{grid-template-columns:1fr}.proj.r .pic{order:0}.hero{padding-top:56px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">mahdi<b>.</b>bousnina</a>
+<ul><li><a href="#projets">Projets</a></li><li><a href="#competences">Compétences</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#contact">Contact</a></li></ul>
+<button id="tg" type="button" aria-label="Changer de thème">thème</button></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="herogrid"><div><div class="kicker">Étudiant en Systèmes Embarqués · ISET Charguia</div>
+<h1>Mahdi<br><em>Bousnina</em></h1>
+<p class="lead">Étudiant en 3<sup>e</sup> année de Licence à l'<strong>ISET Charguia</strong>, passionné par les <strong>systèmes embarqués</strong>, l'<strong>IoT</strong> et l'électronique. J'ai de l'expérience avec les microcontrôleurs <strong>ESP32</strong> et <strong>STM32</strong>, les capteurs et les protocoles de communication, et je développe aussi des applications mobiles.</p>
+<div class="cta"><a class="btn p" href="#projets">Voir mes projets</a><a class="btn" href="https://github.com/mahdi586" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mahdi-bousnina" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="badge"><i></i>Recherche un stage de PFE 2026/2027, à partir de février 2027</div>
+</div><img class="portrait" alt="Mahdi Bousnina" src="data:image/webp;base64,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"></div>
+</div></header>
+
+<section id="projets"><div class="wrap"><div class="sh"><span>01</span><h2>Projets</h2></div>
+<article class="proj"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Station météo ESP32"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="150" width="130" height="90" rx="8" fill="var(--bg)"/><rect x="85" y="170" width="40" height="40" rx="3" fill="var(--acc)" stroke="var(--acc)"/>
+<path d="M60 175h-20M60 200h-20M60 225h-20M190 175h20M190 200h20M190 225h20"/>
+<rect x="260" y="150" width="70" height="90" rx="10" fill="var(--bg)"/><circle cx="295" cy="185" r="14"/><path d="M279 215h32M283 227h24"/>
+<path d="M190 195h70" stroke-dasharray="3 8"/>
+<path d="M125 120q40-40 80 0M140 135q25-24 50 0M155 150q10-8 20 0" stroke="var(--acc)"/>
+<rect x="110" y="300" width="180" height="110" rx="16" fill="var(--bg)"/></g>
+<text x="200" y="352" text-anchor="middle" class="big">24,6°C</text><text x="200" y="385" text-anchor="middle" class="sm">humidité 58 %</text>
+<text x="125" y="268" text-anchor="middle" class="sm">ESP32</text><text x="295" y="268" text-anchor="middle" class="sm">DHT22</text>
+<rect x="170" y="62" width="60" height="22" rx="11" fill="var(--acc)"/><text x="200" y="78" text-anchor="middle" class="tag">Wi-Fi</text><text x="200" y="470" text-anchor="middle" class="cap">Station météo ESP32</text></svg></div></div><div><div class="num">Projet 01 · Stage · FabLab Solidaire</div><h3>Station météo intelligente</h3><p>Station basée sur ESP32 et capteur DHT22. Les données partent en Wi-Fi vers Firebase Realtime Database, une application Flutter les affiche, et une IA locale en Python génère des conseils à partir des mesures.</p><ul class="tags"><li>ESP32</li><li>DHT22</li><li>MicroPython</li><li>Firebase</li><li>Flutter</li><li>IA locale</li></ul></div></article>
+<article class="proj r"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="StudyApp"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="130" y="70" width="140" height="290" rx="22" fill="var(--bg)"/><circle cx="200" cy="190" r="48"/><path d="M200 190V160" stroke="var(--acc)" stroke-width="5"/><rect x="160" y="270" width="80" height="26" rx="13" fill="var(--acc)" stroke="var(--acc)"/><path d="M155 320h90"/></g><text x="200" y="196" text-anchor="middle" class="sm" dy="26">00:14:30</text><text x="200" y="400" text-anchor="middle" class="sm">défis · planning · stats</text><text x="200" y="470" text-anchor="middle" class="cap">StudyApp</text></svg></div></div><div><div class="num">Projet 02 · Mobile · avec Mourad Azefzef</div><h3>StudyApp</h3><p>Application mobile pour mieux organiser ses révisions : minuteur de sessions, planning, défis entre étudiants, statistiques, badges et niveaux. Durées calculées côté serveur, plafond de 6 h, une seule session active à la fois.</p><ul class="tags"><li>Flutter</li><li>ASP.NET Core 8</li><li>EF Core</li><li>PostgreSQL</li><li>JWT</li></ul><p class="note">Code sur GitHub (dépôt privé pour le moment).</p></div></article>
+<article class="proj"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Barrière de parking"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 380h340"/>
+<rect x="40" y="320" width="120" height="44" rx="12" fill="var(--bg)"/><path d="M62 320l18-30h50l18 30"/><circle cx="72" cy="368" r="12" fill="var(--bg)"/><circle cx="130" cy="368" r="12" fill="var(--bg)"/>
+<rect x="290" y="250" width="34" height="130" rx="6" fill="var(--bg)"/><circle cx="307" cy="270" r="8" fill="var(--acc)" stroke="var(--acc)"/>
+<path d="M290 285L180 235" stroke-width="9" stroke="var(--acc)"/>
+<rect x="190" y="205" width="48" height="26" rx="5" fill="var(--bg)" transform="rotate(-0 0 0)"/><circle cx="204" cy="218" r="7"/><circle cx="224" cy="218" r="7"/>
+<path d="M170 190q-20 12-20 32M155 175q-34 20-34 52" stroke="var(--acc)" stroke-dasharray="2 9"/></g>
+<text x="214" y="190" text-anchor="middle" class="sm">HC-SR04</text><text x="307" y="410" text-anchor="middle" class="sm">SG90</text>
+<rect x="40" y="90" width="130" height="26" rx="13" fill="var(--acc)"/><text x="105" y="108" text-anchor="middle" class="tag">UART · PWM</text><text x="200" y="470" text-anchor="middle" class="cap">Barrière de parking</text></svg></div></div><div><div class="num">Projet 03 · Projet d'intégration</div><h3>Barrière de parking intelligente et sécurisée</h3><p>Détection de véhicules avec un capteur ultrason HC-SR04 et commande automatique d'un servomoteur SG90. Communication série UART et signal lumineux par LED.</p><ul class="tags"><li>MicroPython</li><li>HC-SR04</li><li>SG90</li><li>UART</li><li>PWM</li><li>Thonny</li></ul></div></article>
+<article class="proj r"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Feux STM32"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="140" y="70" width="120" height="250" rx="22" fill="var(--bg)"/><path d="M200 320v70M150 390h100"/>
+<circle cx="200" cy="125" r="32" fill="var(--acc)" stroke="var(--acc)"/><circle cx="200" cy="195" r="32"/><circle cx="200" cy="265" r="32"/>
+<rect x="40" y="130" width="64" height="64" rx="8" fill="var(--bg)"/><path d="M104 150h36M104 174h36M40 150h-14M40 174h-14M62 130v-14M82 130v-14M62 194v14M82 194v14"/></g>
+<text x="72" y="168" text-anchor="middle" class="sm">STM32</text>
+<rect x="290" y="150" width="76" height="26" rx="13" fill="var(--acc)"/><text x="328" y="168" text-anchor="middle" class="tag">GPIO · Timer</text><text x="200" y="470" text-anchor="middle" class="cap">Feux STM32</text></svg></div></div><div><div class="num">Projet 04 · Embarqué · STM32</div><h3>Feux de circulation pour élèves du primaire</h3><p>Programmation en C avec STM32 HAL : gestion des GPIO, temporisation par Timer, communication UART. Séquence de feux adaptée à un usage pédagogique.</p><ul class="tags"><li>STM32</li><li>STM32CubeIDE</li><li>C</li><li>HAL</li><li>GPIO</li><li>Timer</li></ul></div></article>
+<article class="proj"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Smart Exam Manager"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="90" y="80" width="220" height="270" rx="14" fill="var(--bg)"/><path d="M90 130h220M150 130v220M210 130v220M270 130v220M90 190h220M90 250h220M90 310h220"/><rect x="155" y="195" width="50" height="50" fill="var(--acc)" stroke="var(--acc)"/><rect x="215" y="255" width="50" height="50" fill="var(--acc)" stroke="var(--acc)" opacity=".55"/></g><text x="200" y="112" text-anchor="middle" class="sm">planning des examens</text><text x="200" y="400" text-anchor="middle" class="sm">salles · dates · suivi</text><text x="200" y="470" text-anchor="middle" class="cap">Smart Exam Manager</text></svg></div></div><div><div class="num">Projet 05 · Gestion d'examens</div><h3>Smart Exam Manager</h3><p>Application pour organiser et suivre les examens, pensée pour simplifier la planification côté établissement.</p><ul class="tags"><li>Gestion d'examens</li><li>Application</li></ul></div></article>
+<article class="proj r"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Recherche de films"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="80" y="90" width="240" height="46" rx="23" fill="var(--bg)"/><circle cx="108" cy="113" r="9"/><path d="M116 121l10 10"/><rect x="80" y="165" width="105" height="150" rx="10" fill="var(--bg)"/><rect x="215" y="165" width="105" height="150" rx="10" fill="var(--bg)"/><path d="M118 215l34 25-34 25z" fill="var(--acc)" stroke="var(--acc)"/><path d="M233 195h70M233 215h50" /></g><text x="200" y="345" text-anchor="middle" class="sm" dy="24">titre · année · note</text><text x="200" y="470" text-anchor="middle" class="cap">Recherche de films</text></svg></div></div><div><div class="num">Projet 06 · Application</div><h3>Recherche de films</h3><p>Application de recherche de films avec une interface claire et rapide pour trouver un titre en quelques secondes.</p><ul class="tags"><li>Interface</li><li>API de films</li></ul></div></article>
+<article class="proj"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Analyse sol et eau"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 300h320v100H40z" fill="var(--bg)"/><path d="M60 330h30M130 350h40M220 325h30M290 355h40M90 380h30M250 385h40"/>
+<path d="M200 140v200"/><rect x="185" y="140" width="30" height="50" rx="6" fill="var(--acc)" stroke="var(--acc)"/><path d="M190 300l10 40 10-40"/>
+<path d="M80 270q0-30 20-30t20 30" /><path d="M300 215q-22 30-22 48a22 22 0 0044 0q0-18-22-48z" fill="var(--bg)"/></g>
+<text x="200" y="125" text-anchor="middle" class="sm">capteur</text><text x="300" y="330" text-anchor="middle" class="sm"></text>
+<rect x="150" y="60" width="100" height="26" rx="13" fill="var(--acc)"/><text x="200" y="78" text-anchor="middle" class="tag">SOL · EAU</text><text x="200" y="470" text-anchor="middle" class="cap">Analyse sol et eau</text></svg></div></div><div><div class="num">Projet 07 · Embarqué</div><h3>Smart Soil &amp; Water Analyzer</h3><p>Système embarqué d'analyse du sol et de l'eau, qui relie des capteurs à un suivi des mesures pour aider les décisions sur le terrain.</p><ul class="tags"><li>Capteurs</li><li>Embarqué</li><li>IoT</li></ul></div></article>
+<article class="proj r"><div class="pic"><div class="pic art"><svg viewBox="0 0 400 500" role="img" aria-label="Surveillance intelligente"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="170" width="150" height="80" rx="14" fill="var(--bg)"/><circle cx="185" cy="210" r="26"/><circle cx="185" cy="210" r="9" fill="var(--acc)" stroke="var(--acc)"/>
+<path d="M260 200l50-24v68l-50-24z" fill="var(--bg)"/><path d="M185 250v50M150 300h70"/>
+<path d="M80 150q-30 60 0 120M55 130q-52 80 0 160" stroke="var(--acc)" stroke-dasharray="2 9"/>
+<rect x="290" y="330" width="70" height="60" rx="10" fill="var(--bg)"/><circle cx="325" cy="360" r="10" fill="var(--acc)" stroke="var(--acc)"/></g>
+<text x="325" y="415" text-anchor="middle" class="sm">alerte</text>
+<rect x="130" y="80" width="140" height="26" rx="13" fill="var(--acc)"/><text x="200" y="98" text-anchor="middle" class="tag">TEMPS RÉEL</text><text x="200" y="470" text-anchor="middle" class="cap">Surveillance intelligente</text></svg></div></div><div><div class="num">Projet 08 · Embarqué</div><h3>Smart surveillance system</h3><p>Système de surveillance intelligent construit autour d'un microcontrôleur, pour détecter et signaler des événements en temps réel.</p><ul class="tags"><li>Microcontrôleur</li><li>Détection</li><li>Temps réel</li></ul></div></article>
+</div></section>
+
+<section id="competences"><div class="wrap">
+<div class="sh"><span>02</span><h2>Compétences</h2></div>
+<div class="grid"><div class="box"><h4>Programmation</h4><ul><li>C</li><li>Python</li><li>MicroPython</li><li>Java</li><li>SQL</li></ul></div><div class="box"><h4>Microcontrôleurs</h4><ul><li>STM32</li><li>ESP32</li><li>Arduino</li></ul></div><div class="box"><h4>Protocoles</h4><ul><li>UART</li><li>CAN</li><li>SPI</li><li>I2C</li></ul></div><div class="box"><h4>Outils</h4><ul><li>STM32CubeIDE</li><li>Android Studio</li><li>VS Code</li><li>Thonny</li><li>PuTTY</li><li>EasyPHP</li></ul></div><div class="box"><h4>Mobile et cloud</h4><ul><li>Flutter</li><li>Firebase Realtime DB</li><li>MQTT</li><li>MySQL</li></ul></div><div class="box"><h4>IA locale et web</h4><ul><li>Python</li><li>Llama</li><li>LM Studio</li><li>HTML</li><li>CSS</li><li>PHP</li><li>JavaScript</li></ul></div></div></div></section>
+
+<section id="parcours"><div class="wrap"><div class="sh"><span>03</span><h2>Parcours</h2></div>
+<div class="xp">
+<div><span><b>2024 – en cours</b><small>ISET Charguia</small></span><p>Licence en Technologies de l'Informatique, Systèmes Embarqués (3<sup>e</sup> année).</p></div>
+<div><span><b>Janvier 2026</b><small>FabLab Solidaire, Jeunes Science de Tunisie</small></span><p>Stage de perfectionnement (1 mois) : station météo intelligente ESP32, Firebase, Flutter, IA locale.</p></div>
+<div><span><b>Juin – Août 2025</b><small>Agent centre d'appel</small></span><p>Gestion des appels entrants et sortants, communication avec les clients.</p></div>
+<div><span><b>Janvier 2025</b><small>Natech</small></span><p>Stage d'initiation (1 mois) : découverte du milieu industriel, travail en équipe, respect des procédures.</p></div>
+<div><span><b>Juin 2024</b><small>Lycée Khaireddine Pacha, Ariana</small></span><p>Baccalauréat Informatique.</p></div>
+<div><span><b>Langues</b><small></small></span><p>Arabe : langue maternelle · Français : courant · Anglais : courant</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="sh"><span>04</span><h2>Contact</h2></div>
+<p class="big">Un stage PFE, un projet, une question ? Écrivez-moi.</p>
+<div class="links">
+<a href="mailto:mahdibousnina3@gmail.com">E-mail <span>mahdibousnina3@gmail.com</span></a>
+<a href="tel:+21620417551">Téléphone <span>20 417 551</span></a>
+<a href="https://www.linkedin.com/in/mahdi-bousnina" target="_blank" rel="noopener">LinkedIn <span>/in/mahdi-bousnina</span></a>
+<a href="https://github.com/mahdi586" target="_blank" rel="noopener">GitHub <span>mahdi586</span></a>
+</div></div></section>
+
+<div class="wrap"><footer><span>© 2026 Mahdi Bousnina</span><span>Ariana, Tunisie</span></footer></div>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('tg');
+b.onclick=function(){var d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'}})();
+</script>
+</body></html>
